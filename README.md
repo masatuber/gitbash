@@ -1,0 +1,2 @@
+# gitbash
+git コマンドのみ
