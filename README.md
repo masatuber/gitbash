@@ -62,4 +62,13 @@ git commit でコミット（セーブ）
 GitHub上にリモートリポジトリを作る
 git remote add でローカルリポジトリとリモートリポジトリを紐づける
 git push -u origin head でローカルリポジトリでコミットしたものをリモートリポジトリに反映して同期
+
+! [rejected] practice1 -> practice1 (fetch first) error: failed to push some refs to
+自分のローカルには存在しないコミットがあるため、push が拒否されている状態です。
+通常は git pull でリモートの変更を取り込んでから git push すれば解決します。
+git pull origin  branch
+プッシュできないとき
+git status
+git branch
+git log --oneline --graph --all
 ```
